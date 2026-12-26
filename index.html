@@ -4,9 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#07111f
-<meta name="description" content="BASEX Launcher 2.0 Official Download">
-
+<meta name="theme-color" content="#07111f">
 <title>BASEX LAUNCHER 2.0</title>
 
 <style>
@@ -20,22 +18,22 @@ body {
     background: #07111f;
     color: #eaf5ff;
     font-family: Arial, sans-serif;
-    min-height: 100vh;
 }
 
 header {
-    padding: 22px;
-    border-bottom: 1px solid #16415d;
+    height: 75px;
+    padding: 0 7%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #16415d;
 }
 
 .logo {
     color: #43d9ff;
-    font-size: 22px;
+    font-size: 23px;
     font-weight: 900;
-    letter-spacing: 4px;
+    letter-spacing: 5px;
 }
 
 .status {
@@ -45,44 +43,44 @@ header {
 }
 
 .hero {
-    padding: 85px 20px 65px;
+    min-height: 650px;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
-    background: radial-gradient(
-        ellipse at center,
-        #103956 0%,
-        #07111f 65%
-    );
+    justify-content: center;
+    background: radial-gradient(ellipse, #123c59, #07111f 70%);
 }
 
 .tag {
     color: #43d9ff;
-    letter-spacing: 5px;
+    letter-spacing: 6px;
     font-size: 12px;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
 
 h1 {
     color: #43d9ff;
-    font-size: clamp(38px, 8vw, 76px);
-    font-weight: 900;
+    font-size: clamp(38px, 8vw, 80px);
     letter-spacing: 3px;
     text-shadow: 0 0 30px #008cff;
 }
 
 .subtitle {
-    margin-top: 18px;
-    color: #9ab8cc;
+    margin-top: 20px;
+    color: #a0bfd4;
     letter-spacing: 2px;
     font-size: 13px;
 }
 
 .download-panel {
-    max-width: 650px;
-    margin: 40px auto 0;
-    padding: 35px 20px;
-    background: #102239;
+    width: min(100%, 550px);
+    margin-top: 45px;
+    padding: 35px 25px;
     border: 1px solid #176087;
-    border-radius: 20px;
+    border-radius: 18px;
+    background: #102239;
     box-shadow: 0 0 35px #003b5c55;
 }
 
@@ -93,26 +91,25 @@ h1 {
 }
 
 .download-panel h2 {
-    margin: 15px 0;
-    font-size: 25px;
+    margin: 18px 0;
 }
 
 .download-panel p {
     color: #91aec5;
-    line-height: 1.7;
+    line-height: 1.8;
     font-size: 14px;
 }
 
 .download-button {
     display: inline-block;
     margin-top: 25px;
-    padding: 17px 35px;
+    padding: 18px 35px;
+    border-radius: 10px;
     background: #43d9ff;
     color: #07111f;
-    text-decoration: none;
     font-weight: 900;
-    border-radius: 10px;
-    transition: 0.2s;
+    text-decoration: none;
+    transition: .2s;
 }
 
 .download-button:hover {
@@ -123,64 +120,60 @@ h1 {
 
 section {
     max-width: 1000px;
-    margin: 65px auto;
+    margin: 80px auto;
     padding: 0 20px;
 }
 
 .section-title {
-    color: #43d9ff;
     text-align: center;
-    font-size: 24px;
+    color: #43d9ff;
+    letter-spacing: 4px;
     margin-bottom: 30px;
-    letter-spacing: 3px;
 }
 
 .features {
     display: grid;
-    grid-template-columns: repeat(
-        auto-fit,
-        minmax(220px, 1fr)
-    );
-    gap: 18px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
 }
 
 .feature {
+    padding: 28px;
     background: #102239;
     border: 1px solid #16415d;
     border-radius: 15px;
-    padding: 25px;
-    transition: 0.2s;
+    transition: .2s;
 }
 
 .feature:hover {
     border-color: #43d9ff;
-    transform: translateY(-4px);
+    transform: translateY(-5px);
 }
 
 .feature h3 {
     color: #43d9ff;
-    margin-bottom: 12px;
+    margin-bottom: 15px;
     letter-spacing: 2px;
 }
 
 .feature p {
     color: #91aec5;
+    line-height: 1.8;
     font-size: 14px;
-    line-height: 1.7;
 }
 
 .info {
+    padding: 25px;
     background: #102239;
     border: 1px solid #16415d;
     border-radius: 15px;
-    padding: 25px;
 }
 
 .info-row {
     display: flex;
     justify-content: space-between;
-    gap: 10px;
-    padding: 13px 0;
+    gap: 15px;
+    padding: 15px 0;
     border-bottom: 1px solid #24415b;
     font-size: 13px;
 }
@@ -200,8 +193,8 @@ section {
 }
 
 footer {
-    text-align: center;
     padding: 35px 15px;
+    text-align: center;
     border-top: 1px solid #16415d;
     color: #67859e;
     font-size: 11px;
@@ -210,19 +203,12 @@ footer {
 
 @media(max-width: 600px) {
     header {
-        padding: 17px;
-    }
-
-    .logo {
-        font-size: 17px;
+        padding: 0 20px;
     }
 
     .hero {
-        padding-top: 60px;
-    }
-
-    .download-panel {
-        margin-top: 30px;
+        min-height: 550px;
+        padding: 70px 15px;
     }
 }
 </style>
@@ -261,6 +247,8 @@ footer {
         <a
             class="download-button"
             href="https://github.com/nurung0823/basex-launcher/releases/latest/download/BaseXLauncher.apk"
+            target="_blank"
+            rel="noopener"
         >
             ↓ DOWNLOAD APK
         </a>
@@ -270,6 +258,7 @@ footer {
         </p>
 
     </div>
+
 </div>
 
 <section>
