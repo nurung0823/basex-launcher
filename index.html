@@ -4,112 +4,345 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>BASEX LAUNCHER 2.0</title>
+
+<meta name="theme-color" content="#07111f">
+<meta name="description" content="BASEX Launcher - Futuristic Android Mission Control">
+
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- background:#06101e;
- color:#eaf5ff;
- font-family:Arial,sans-serif;
- text-align:center;
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
-header{
- padding:25px;
- border-bottom:1px solid #16415d;
- color:#43d9ff;
- font-weight:bold;
- letter-spacing:4px;
+
+body {
+    background: #07111f;
+    color: #eaf5ff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
 }
-main{padding:65px 20px}
-h1{
- font-size:clamp(38px,8vw,75px);
- margin:15px 0;
- color:#43d9ff;
- text-shadow:0 0 25px #008cff;
+
+header {
+    padding: 22px;
+    border-bottom: 1px solid #16415d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
-.subtitle{color:#91aec5;letter-spacing:3px}
-.panel{
- max-width:700px;
- margin:35px auto;
- padding:30px;
- background:#102239;
- border:1px solid #176087;
- border-radius:20px;
- box-shadow:0 0 30px #002e4c55;
+
+.logo {
+    color: #43d9ff;
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 4px;
 }
-button{
- background:#43d9ff;
- color:#06101e;
- border:0;
- padding:17px 35px;
- border-radius:10px;
- font-weight:bold;
- font-size:16px;
- cursor:pointer;
+
+.status {
+    color: #43e6a0;
+    font-size: 11px;
+    letter-spacing: 2px;
 }
-button:hover{background:white}
-.features{
- display:flex;
- flex-wrap:wrap;
- justify-content:center;
- gap:15px;
+
+.hero {
+    padding: 90px 20px 65px;
+    text-align: center;
+    background:
+        radial-gradient(
+            ellipse at center,
+            #103956 0%,
+            #07111f 65%
+        );
 }
-.feature{
- background:#102239;
- border:1px solid #16415d;
- border-radius:12px;
- padding:20px;
- width:190px;
+
+.tag {
+    color: #43d9ff;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 20px;
 }
-footer{
- padding:30px;
- color:#67859e;
- font-size:12px;
+
+h1 {
+    color: #43d9ff;
+    font-size: clamp(38px, 8vw, 76px);
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-shadow: 0 0 30px #008cff;
+}
+
+.subtitle {
+    margin-top: 18px;
+    color: #9ab8cc;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.download-panel {
+    max-width: 650px;
+    margin: 40px auto 0;
+    padding: 35px 20px;
+    background: rgba(16, 34, 57, 0.9);
+    border: 1px solid #176087;
+    border-radius: 20px;
+    box-shadow: 0 0 35px #003b5c55;
+}
+
+.version {
+    color: #43e6a0;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.download-panel h2 {
+    margin: 15px 0;
+    font-size: 25px;
+}
+
+.download-panel p {
+    color: #91aec5;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.download-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 17px 35px;
+    background: #43d9ff;
+    color: #07111f;
+    text-decoration: none;
+    font-weight: 900;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.download-button:hover {
+    background: white;
+    box-shadow: 0 0 25px #43d9ff;
+    transform: translateY(-3px);
+}
+
+section {
+    max-width: 1000px;
+    margin: 65px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    color: #43d9ff;
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 30px;
+    letter-spacing: 3px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+    gap: 18px;
+}
+
+.feature {
+    background: #102239;
+    border: 1px solid #16415d;
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.2s;
+}
+
+.feature:hover {
+    border-color: #43d9ff;
+    transform: translateY(-4px);
+}
+
+.feature h3 {
+    color: #43d9ff;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+}
+
+.feature p {
+    color: #91aec5;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.info {
+    background: #102239;
+    border: 1px solid #16415d;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 13px 0;
+    border-bottom: 1px solid #24415b;
+    font-size: 13px;
+}
+
+.info-row:last-child {
+    border: none;
+}
+
+.info-row span:first-child {
+    color: #91aec5;
+}
+
+.info-row span:last-child {
+    color: #43d9ff;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    border-top: 1px solid #16415d;
+    color: #67859e;
+    font-size: 11px;
+    line-height: 2;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 17px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .hero {
+        padding-top: 65px;
+    }
+
+    .download-panel {
+        margin-top: 30px;
+    }
 }
 </style>
 </head>
+
 <body>
 
-<header>BASEX // OFFICIAL WEBSITE</header>
+<header>
+    <div class="logo">BASEX</div>
+    <div class="status">● SYSTEM ONLINE</div>
+</header>
 
-<main>
- <p class="subtitle">MISSION CONTROL SYSTEM</p>
- <h1>BASEX LAUNCHER</h1>
- <p>YOUR PERSONAL ANDROID MISSION CONTROL</p>
+<div class="hero">
 
- <div class="panel">
-  <h2>BASEX LAUNCHER 2.0</h2>
-  <p>미래형 우주선 조종석에서 영감을 받은 안드로이드 런처.</p>
-  <a href="https://github.com/깃허브아이디/basex-launcher/releases/latest/download/BaseXLauncher.apk">
-   <button>⬇ DOWNLOAD APK</button>
-  </a>
-  <p style="color:#91aec5;font-size:12px">
-   ANDROID APPLICATION · VERSION 2.0
-  </p>
- </div>
+    <div class="tag">MISSION CONTROL SYSTEM</div>
 
- <h2 style="color:#43d9ff">SYSTEM FEATURES</h2>
+    <h1>BASEX LAUNCHER</h1>
 
- <div class="features">
-  <div class="feature">
-   <h3>APPLICATIONS</h3>
-   <p>설치된 앱 검색 및 실행</p>
-  </div>
-  <div class="feature">
-   <h3>FLIGHTS</h3>
-   <p>인천공항 실시간 항공편 조회</p>
-  </div>
-  <div class="feature">
-   <h3>OVERVIEW</h3>
-   <p>시스템 상태 대시보드</p>
-  </div>
- </div>
-</main>
+    <div class="subtitle">
+        YOUR PERSONAL ANDROID MISSION CONTROL
+    </div>
+
+    <div class="download-panel">
+
+        <div class="version">LATEST VERSION · 2.0</div>
+
+        <h2>BASEX LAUNCHER</h2>
+
+        <p>
+            미래형 우주선 조종석에서 영감을 받은<br>
+            안드로이드 미션 컨트롤 런처.
+        </p>
+
+        <a
+            class="download-button"
+            href="https://github.com/nurung0823/basex-launcher/releases/latest/download/BaseXLauncher.apk"
+        >
+            ↓ DOWNLOAD APK
+        </a>
+
+        <p style="margin-top:18px;font-size:11px;">
+            ANDROID APPLICATION · FREE
+        </p>
+
+    </div>
+</div>
+
+<section>
+
+    <h2 class="section-title">SYSTEM FEATURES</h2>
+
+    <div class="features">
+
+        <div class="feature">
+            <h3>01 / OVERVIEW</h3>
+            <p>
+                시스템 상태를 확인하는<br>
+                미래형 미션 컨트롤 대시보드.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h3>02 / APPLICATIONS</h3>
+            <p>
+                설치된 앱을 검색하고<br>
+                빠르게 실행하는 앱 런처.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h3>03 / FLIGHTS</h3>
+            <p>
+                인천국제공항의 항공편 정보를<br>
+                실시간으로 확인하는 기능.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2 class="section-title">SYSTEM INFORMATION</h2>
+
+    <div class="info">
+
+        <div class="info-row">
+            <span>APPLICATION</span>
+            <span>BASEX LAUNCHER</span>
+        </div>
+
+        <div class="info-row">
+            <span>VERSION</span>
+            <span>2.0</span>
+        </div>
+
+        <div class="info-row">
+            <span>PLATFORM</span>
+            <span>ANDROID</span>
+        </div>
+
+        <div class="info-row">
+            <span>DEVELOPER</span>
+            <span>NURUNG0823</span>
+        </div>
+
+        <div class="info-row">
+            <span>STATUS</span>
+            <span>ONLINE</span>
+        </div>
+
+    </div>
+
+</section>
 
 <footer>
- BASEX LAUNCHER © 2026<br>
- MISSION CONTROL SYSTEM
+    BASEX LAUNCHER © 2026<br>
+    MISSION CONTROL SYSTEM<br>
+    DEVELOPED BY NURUNG0823
 </footer>
 
 </body>
